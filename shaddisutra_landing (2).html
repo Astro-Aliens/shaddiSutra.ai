@@ -1,0 +1,100 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShaddiSutra.ai — One Platform for Every Wedding Need</title>
+  <style>
+    :root{--pink:#e11d48;--muted:#6b7280;--bg:#fff7f9}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:linear-gradient(180deg,#fff0f6 0%, #fff 60%); color:#111}
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 32px;background:#fff;box-shadow:0 2px 8px rgba(15,23,42,0.06);position:sticky;top:0;z-index:10}
+    .logo{color:var(--pink);font-weight:700;font-size:20px}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:80px 20px}
+    .hero h1{font-size:44px;color:var(--pink);margin:0 0 14px}
+    .hero p{max-width:820px;color:#374151;margin:0 0 22px;font-size:18px;line-height:1.5}
+    .btn{background:var(--pink);color:#fff;padding:12px 22px;border-radius:999px;border:none;font-weight:700;cursor:pointer}
+    section{padding:56px 20px}
+    .center{max-width:1100px;margin:0 auto}
+    .grid{display:grid;gap:20px}
+    .grid-3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .card{background:#fff;border-radius:12px;padding:22px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .muted{color:var(--muted)}
+    footer{padding:20px;text-align:center;color:var(--muted);background:#fff;border-top:1px solid #f3f4f6}
+    input[type=email]{padding:10px 12px;border-radius:100px 0 0 100px;border:1px solid #e5e7eb;min-width:260px}
+    .submit{padding:10px 16px;border-radius:0 100px 100px 0;border:none;background:var(--pink);color:#fff;font-weight:700;cursor:pointer}
+    @media (min-width:900px){ .hero h1{font-size:56px} .hero p{font-size:20px} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">ShaddiSutra.ai</div>
+    <nav>
+      <a href="#problem">Problem</a>
+      <a href="#solution">Solution</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>One Platform for Every Wedding Need</h1>
+      <p>AI-powered platform that unifies matchmaking, event planning, vendor booking, and more — making weddings simple, smart, and stress-free.</p>
+      <button class="btn">Get Early Access</button>
+    </section>
+
+    <section id="problem" style="background:#fff">
+      <div class="center">
+        <h2 style="text-align:center;color:var(--pink);margin-bottom:10px">The Problem</h2>
+        <p class="muted" style="text-align:center;max-width:900px;margin:0 auto">Today’s matrimonial and wedding planning processes are fragmented — users jump between multiple platforms for matchmaking, vendors, venues, and coordination. Existing apps are outdated, impersonal, and lack emotional intelligence.</p>
+      </div>
+    </section>
+
+    <section id="solution" style="background:#fff7fb">
+      <div class="center">
+        <h2 style="text-align:center;color:var(--pink);margin-bottom:12px">Our Solution</h2>
+        <p class="muted" style="text-align:center;max-width:900px;margin:0 auto">ShaddiSutra.ai integrates AI-based matchmaking, smart vendor management, and seamless coordination tools — bringing all wedding needs under one digital roof. It’s not just a service; it’s your intelligent wedding partner.</p>
+      </div>
+    </section>
+
+    <section id="features" style="background:#fff">
+      <div class="center">
+        <h2 style="text-align:center;color:var(--pink);margin-bottom:22px">Key Features</h2>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3 style="color:var(--pink);margin-top:0">AI Matchmaking</h3>
+            <p class="muted">Find partners based on emotional, psychological, and lifestyle compatibility — beyond traditional filters.</p>
+          </div>
+          <div class="card">
+            <h3 style="color:var(--pink);margin-top:0">Vendor Integration</h3>
+            <p class="muted">Book photographers, venues, designers, and planners — all verified and reviewed in one place.</p>
+          </div>
+          <div class="card">
+            <h3 style="color:var(--pink);margin-top:0">Smart Coordination</h3>
+            <p class="muted">AI reminders, budgeting tools, and smart checklists ensure every detail is handled effortlessly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="background:#fff7f5">
+      <div class="center" style="text-align:center">
+        <h2 style="color:var(--pink);margin-bottom:8px">Stay Connected</h2>
+        <p class="muted">Want to collaborate or get early access? Drop your email and we’ll reach out soon.</p>
+        <div style="margin-top:12px">
+          <form action="#" onsubmit="event.preventDefault(); alert('Thanks! We will reach out.');">
+            <input type="email" placeholder="Enter your email" required />
+            <button class="submit">Submit</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 ShaddiSutra.ai — All Rights Reserved.
+  </footer>
+</body>
+</html>
